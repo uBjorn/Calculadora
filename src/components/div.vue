@@ -10,7 +10,7 @@ function div() {
 
 </script>
 
-
+   
 <template>
     <h2>Divisão</h2>
      <div>

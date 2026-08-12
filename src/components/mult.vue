@@ -10,7 +10,7 @@ function mult() {
 
 </script>
 
-
+ 
 <template>
     <h2>Multiplicação</h2>
      <div>

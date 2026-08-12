@@ -10,7 +10,7 @@ function somar() {
 
 </script>
 
-
+ 
 <template>
     <h2>Soma</h2>
      <div>

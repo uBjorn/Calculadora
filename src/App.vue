@@ -104,7 +104,7 @@ p {
 h2 {
   font-size: 1.2rem;
   color: #ffffff;
-  font-family: 'Arial', sans-serif;
+  font-family: 'Arial', sans-serif;  
   margin-bottom: 1rem;
 }
 

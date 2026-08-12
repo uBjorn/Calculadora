@@ -9,7 +9,7 @@ function sub() {
 }
 
 </script>
-
+ 
 
 <template>
     <h2>Subtração</h2>
